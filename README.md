@@ -20,8 +20,10 @@ PostgreSQL and Python ETL pipeline combining IBB hourly public transit data with
 python -m venv venv
 venv\Scripts\activate
 pip install -r requirements.txt
+```
 
 Copy `.env.example` to `.env`, set your PostgreSQL credentials, then run:
 
 ```bash
 python pipeline.py
+```

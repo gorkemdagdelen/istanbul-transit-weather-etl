@@ -1,6 +1,6 @@
 # istanbul-transit-weather-etl
 
-PostgreSQL and Python ETL pipeline combining IBB hourly public transit data with Open-Meteo historical weather data (Sep-Oct 2024).
+PostgreSQL and Python ETL pipeline combining IBB hourly public transit data with Open-Meteo historical weather data (September – mid-October 2024).
 
 ## How it works
 
